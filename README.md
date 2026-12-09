@@ -59,6 +59,15 @@ Building web applications with Java, Spring Boot, React, and SQL.
 - Added validation to prevent negative balances, duplicate accounts, and overdrafts.
 - Handled errors such as insufficient funds, invalid IDs, and invalid input.
 
+  ### 💬 Full Stack Chat: Real-Time Chat Application
+**React.js · Node.js · Express · MongoDB · Socket.IO · JWT** · [Repository](https://github.com/gopinath-mk/Full-Stack-Chat)
+
+- Built a real-time chat application with a React (Vite) frontend and a Node.js/Express backend.
+- Implemented JWT-based authentication with register and login flows.
+- Used Socket.IO for instant messaging and online user tracking.
+- Designed REST APIs and MongoDB (Mongoose) models for users, conversations, and messages.
+- Added middleware for authentication, error handling, and rate limiting.
+
 ### 📚 I-Learning: Interactive Learning Platform
 **React.js · JavaScript · AI-based Grading**
 
