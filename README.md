@@ -51,14 +51,13 @@ Building web applications with Java, Spring Boot, React, and SQL.
 ## 🚀 Featured Projects
 
 ### 🏦 Banking Management System
-**Java · Spring Boot · Spring Data JPA · Hibernate · MySQL · REST APIs**
+**Java · Spring Boot · Spring Data JPA · Hibernate · MySQL · REST APIs** · [Repository](https://github.com/gopinath-mk/Banking-Management-Application)
 
 - Built a layered backend using the Controller–Service–Repository architecture.
 - Developed REST endpoints for authentication, users, accounts, transactions, and loans.
 - Used Spring Data JPA and Hibernate to model related entities in MySQL.
 - Added validation to prevent negative balances, duplicate accounts, and overdrafts.
 - Handled errors such as insufficient funds, invalid IDs, and invalid input.
-
   ### 💬 Full Stack Chat: Real-Time Chat Application
 **React.js · Node.js · Express · MongoDB · Socket.IO · JWT** · [Repository](https://github.com/gopinath-mk/Full-Stack-Chat)
 
